@@ -35,12 +35,6 @@ Este documento está organizado pelas seguintes seções:
 
 **Descrição da Solução:** Resume e organiza os principais benefícios e recursos que o produto oferece. 
 
-**Restrições do Projeto:** Apresenta as principais dificuldades relacionadas ao projeto.
-
-**Intervalos de Qualidade:** Define parâmetros esperados para garantir um bom desempenho do produto.
-
-**Protótipos:** Consiste em representações gráficas da interface do sistema, a fim de ilustrar com clareza alguns dos requisitos funcionais levantados.
-
 # Posicionamento
 
 Nesta seção, é possível contemplar uma descrição mais detalhada acerca do problema que será resolvido por meio da presente solução de software.
@@ -98,8 +92,6 @@ Nesta seção, é possível contemplar uma descrição mais detalhada acerca do 
 
    **Descrição e Interesse:**  Visualiza de forma quantitativa os interessados
 
-## Principais Necessidades dos Usuários e dos Envolvidos
-
 # Descrição da Solução
 
 ## Perspectiva do Produto
@@ -119,5 +111,3 @@ O sistema irá atacar os problemas de forma a minimizar o esforço em saber a qu
    **Benefício para o usuário:** Certificado automatizado
 
    **Recursos do Sistema:** Comprovante único para cada cadastro
-
-## Conceito de Pronto do Produto
