@@ -11,8 +11,11 @@
 
 ## Finalidade
 
+Esse documento visa esclarecer as principais características do sistema de emissão de certificado para o congresso de ESW, entendendo seu escopo e contexto.
 
 ## Escopo
+
+O sistema é uma solução web desenvolvida para registrar usuários interessados em participar do congresso de ESW, ao final da requisição de participação o sistema deve emitir um certificado.
 
 ## Definições, Acrônimos e Abreviações
 
@@ -44,21 +47,22 @@ Nesta seção, é possível contemplar uma descrição mais detalhada acerca do 
 
 ## Descrição do Problema
 
-## Resumo da Descrição do Problema
+* Avaliar interesse do público.
+* Comprovar que usuário é um interessado
 
 ## Sentença de Posição do Produto
 
-**Para:** População brasileira em geral.
+**Para:** Organizadores do evento
 
-**Que:** Em grande parte, não possui acesso à ferramentas de auxílio de controle de finanças pessoais.
+**Que:** Tem dificuldade em gerenciar os interessados no evento
 
 **O produto:** Caracteriza-se como um Web Site.
 
-**Que:** Fornecerá além de um simples controle de fluxo de caixa, dicas financeiras e simulações de metas pessoais (investimentos).
+**Que:** Fornecerá um cadastro de usuário com comprovante.
 
-**Diferente:** De grande parte do sistemas de apoio às finanças pessoais, no âmbito mais simples. Desconsidera-se gerenciadores financeiros oferecidos por instituições bancárias através do internet banking, pois são ferramentas robustas mas em todos possuem acesso.
+**Diferente:** Processos manuais e emails que estão aptos a mais erros.
 
-**Nosso Produto:** Fornecerá diretrizes de educação financeira e auxiliará em formação de planos para acúmulos de capital. Adicionalmente, possibilitará geração de gráficos para acompanhamento de históricos.
+**Nosso Produto:** Irá prover a contagem dos interessados e um padronizado comprovante de forma automatica
 
 # Partes Envolvidas
 
@@ -66,41 +70,33 @@ Nesta seção, é possível contemplar uma descrição mais detalhada acerca do 
 
 * **Primeiro envolvido**
 
-   **Nome:** Disciplina Desenho de Software.
+   **Nome:** Organizador do evento
 
-   **Descrição:** O docente responsável pela disciplina requer a implementação da ementa da mesma em forma de projeto de software.
+   **Descrição:** Controla os riscos do evento e o fluxo do congresso.
 
-   **Responsabilidades:** Monitorar o andamento do projeto e orientar o time de desenvolvimento em diversos aspectos que envolvem codificação e documentação que culminam no produto final (o software).
+   **Responsabilidades:** Manter-se informado sobre os interessados de forma quantitativa
 
 * **Segundo envolvido**
 
-   **Nome:** Especialistas no contexto de finanças.
+   **Nome:** Palestrante
 
-   **Descrição:** Docentes da disciplina Engenharia Econômica do Campus UNB/Gama.
+   **Descrição:** Provedor de conteúdo no evento.
 
-   **Responsabilidades:** Orientação quanto aos aspectos específicos do contexto de finanças.
-
-* **Terceiro envolvido**
-
-   **Nome:** Membros do Projeto - alunos de graduação do curso de Engenharia de Software.
-
-   **Descrição:** Alunos da disciplina Desenho de Software que buscam a obtenção do corrente componente curricular por meio do desenvolvimento da solução de software.
-
-   **Responsabilidades:** Aplicar conceitos adquiridos na disciplina Desenho de Software de forma a sanar problemas reais.
+   **Responsabilidades:** Informar conteúdo abordado
 
 ## Resumo dos Usuários
 
 * **Primeiro usuário potencial**
 
-   **Nome:** Membros do Projeto - alunos de graduação do curso de Engenharia de Software .
+   **Nome:** Interessado no evento
 
-   **Descrição e Interesse:** Visão holística do produto gerado. Olhar o software e criticar seu desempenho, qualidade, nicho e outros correlatos.
+   **Descrição e Interesse:** Cidadão que esteja interessado em algum conteúdo, de forma a se cadastrar e conseguir um certificado
 
 * **Segundo usuário potencial**
 
-   **Nome:** População Brasileira.
+   **Nome:** Organizador do evento
 
-   **Descrição e Interesse:** Conjunto de pessoas que utilizarão o software com o objetivo de melhorar a organização das finanças pessoais.
+   **Descrição e Interesse:**  Visualiza de forma quantitativa os interessados
 
 ## Principais Necessidades dos Usuários e dos Envolvidos
 
@@ -108,28 +104,20 @@ Nesta seção, é possível contemplar uma descrição mais detalhada acerca do 
 
 ## Perspectiva do Produto
 
+O sistema irá atacar os problemas de forma a minimizar o esforço em saber a quantidade de interessados e quais são eles quando necessário.
+
 ## Resumo dos Recursos
 
 * **Primeiro recurso**
 
-   **Benefício para o usuário:** Visualização precisa das receitas e despesas.
+   **Benefício para o usuário:** Visualização de interessados
 
-   **Recursos do Sistema:** Lançamento de receitas e despesas por categoria, possibilitando geração de gráficos para acompanhamento em uma categoria específica.
+   **Recursos do Sistema:** Lista de pessoas cadastradas nas palestras
 
 * **Segundo recurso**
 
-   **Benefício para o usuário:** Assimilação de conceitos de educação financeira.
+   **Benefício para o usuário:** Certificado automatizado
 
-   **Recursos do Sistema:** Fornecimento de dicas de educação financeira no âmbito pessoal.
-
-* **Terceiro recurso**
-
-   **Benefício para o usuário:** Planejamento futuro de aquisição de bens.
-
-   **Recursos do Sistema:** Simulação de acúmulo de capitais para realização de metas pessoais de vida.
+   **Recursos do Sistema:** Comprovante único para cada cadastro
 
 ## Conceito de Pronto do Produto
-
-# Restrições do Projeto
-
-O software EqLibra - Sistema de Gerenciamento Financeiro não será desenvolvido com aplicabilidade para dispositivos móveis. Dessa maneira, poderá ser contemplada variação do tempo de execução de atividades de device para device.
