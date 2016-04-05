@@ -5,6 +5,7 @@
 |     **Nome**     |   **GitHub**                                       |       **Contato**          |
 |------------------|:--------------------------------------------------:|:--------------------------:|
 |   Phelipe Wener   | [@pwener](https://github.com/pwener)           | phwener@gmail.com    |
+|   Vinicius Pinheiro   | [@vinypinheiro](https://github.com/vinypinheiro)           | viny-pinheiro@hotmail.com    |
 
 # Introdução
 
